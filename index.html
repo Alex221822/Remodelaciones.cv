@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV Pintura y Plomería | Remodelaciones y mantenimiento</title>
+  <meta name="description" content="Pintura, plomería, remodelaciones y mantenimiento en general. Calculá tu pintura y pedí presupuesto por WhatsApp.">
+  <meta property="og:title" content="CV Pintura y Plomería">
+  <meta property="og:description" content="Una solución para cada situación. Pedí tu presupuesto.">
+  <meta property="og:image" content="https://alex221822.github.io/Remodelaciones.cv/img/logo-completo.jpg">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="img/logo-cv.jpg" alt="" width="75" height="40"><span>Pintura <b>y</b> Plomería</span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+  <nav id="menu">
+    <a href="#servicios">Servicios</a>
+    <a href="#trabajos">Antes y después</a>
+    <a href="#calculadora">Calculadora</a>
+    <a href="#urgencias">Plomería</a>
+    <a href="#contacto">Consultas</a>
+  </nav>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <h1 class="oculto">CV Pintura y Plomería: mantenimiento en general</h1>
+  <img src="img/logo-completo.jpg" alt="CV Pintura y Plomería. Mantenimiento en general. Una solución para cada situación." width="1536" height="1024">
+  <div class="portada-texto">
+    <p>Pintura, plomería, remodelaciones y arreglos para casas, comercios y consorcios.</p>
+    <div class="botones">
+      <a class="btn btn-wa" data-wa="Hola Cesar, quiero pedir un presupuesto." href="#contacto">Pedir presupuesto por WhatsApp</a>
+      <a class="btn btn-linea" href="#calculadora">Calcular mi pintura</a>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="seccion">
+  <h2>Qué hacemos</h2>
+  <div class="grilla">
+    <article class="tarjeta destacada"><h3>Pintura</h3><ul><li>Interiores y exteriores</li><li>Techos y cielorrasos</li><li>Rejas, aberturas y maderas</li><li>Tratamiento de humedad y grietas</li></ul><a data-wa="Hola Cesar, quiero consultar por un trabajo de PINTURA." href="#contacto">Consultar pintura →</a></article>
+    <article class="tarjeta destacada"><h3>Plomería</h3><ul><li>Pérdidas de agua y filtraciones</li><li>Destapaciones</li><li>Grifería y sanitarios</li><li>Tanques, bombas y cañerías</li></ul><a data-wa="Hola Cesar, quiero consultar por un trabajo de PLOMERÍA." href="#contacto">Consultar plomería →</a></article>
+    <article class="tarjeta"><h3>Remodelaciones</h3><ul><li>Baños y cocinas</li><li>Revestimientos y pisos</li><li>Arreglos de albañilería</li></ul><a data-wa="Hola Cesar, quiero consultar por una REMODELACIÓN." href="#contacto">Consultar remodelación →</a></article>
+    <article class="tarjeta"><h3>Mantenimiento general</h3><ul><li>Arreglos del hogar</li><li>Locales y oficinas</li><li>Mantenimiento periódico</li></ul><a data-wa="Hola Cesar, quiero consultar por MANTENIMIENTO." href="#contacto">Consultar mantenimiento →</a></article>
+  </div>
+  <h2 class="sub">Cómo trabajamos</h2>
+  <ol class="pasos">
+    <li><b>Nos escribís</b><span>Contanos el problema y mandá fotos.</span></li>
+    <li><b>Visita y medición</b><span>Vemos el lugar y tomamos medidas.</span></li>
+    <li><b>Presupuesto</b><span>Detalle de trabajo, materiales y plazo.</span></li>
+    <li><b>Trabajo y entrega</b><span>Lo hacemos y lo revisamos juntos.</span></li>
+  </ol>
+</section>
+
+<section id="trabajos" class="seccion oscura">
+  <h2>Antes y después</h2>
+  <p class="ayuda">Deslizá la línea amarilla para comparar.</p>
+  <div class="filtros" id="filtros"></div>
+  <div class="grilla galeria" id="galeria"></div>
+</section>
+
+<section id="calculadora" class="seccion">
+  <h2>Calculadora de pintura</h2>
+  <p class="ayuda">Medidas en metros. Sirve como estimación: la medición final se hace en la visita.</p>
+
+  <div class="calc">
+    <div>
+      <fieldset>
+        <legend>Cargar una habitación completa</legend>
+        <div class="fila3">
+          <label>Largo<input type="number" id="hLargo" min="0" step="0.01" inputmode="decimal" placeholder="4"></label>
+          <label>Ancho<input type="number" id="hAncho" min="0" step="0.01" inputmode="decimal" placeholder="3"></label>
+          <label>Alto<input type="number" id="hAlto" min="0" step="0.01" inputmode="decimal" placeholder="2.6"></label>
+        </div>
+        <button type="button" class="btn btn-negro" id="addHab">Agregar 4 paredes</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tabla de medición: paredes y techos</legend>
+        <div class="tabla-medidas" id="superficies"></div>
+        <button type="button" class="btn-chico" id="addPared">+ Pared</button>
+        <button type="button" class="btn-chico" id="addTecho">+ Techo</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Puertas y ventanas (se descuentan)</legend>
+        <div class="tabla-medidas" id="aberturas"></div>
+        <button type="button" class="btn-chico" id="addPuerta">+ Puerta</button>
+        <button type="button" class="btn-chico" id="addVentana">+ Ventana</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pintura</legend>
+        <label>Tipo
+          <select id="tipo">
+            <option value="10">Látex interior (10 m²/L)</option>
+            <option value="8">Látex exterior (8 m²/L)</option>
+            <option value="11">Cielorraso (11 m²/L)</option>
+            <option value="12">Esmalte sintético (12 m²/L)</option>
+          </select>
+        </label>
+        <div class="fila3">
+          <label>Manos<select id="manos"><option>1</option><option selected>2</option><option>3</option></select></label>
+          <label>Rinde m²/L<input type="number" id="rinde" min="1" step="0.5" value="10"></label>
+          <label>Sobrante %<input type="number" id="extra" min="0" max="50" value="10"></label>
+        </div>
+        <label class="check"><input type="checkbox" id="fijador"> Sumar fijador sellador (pared nueva o descascarada)</label>
+      </fieldset>
+    </div>
+
+    <aside class="resultado" aria-live="polite">
+      <h3>Tu estimación</h3>
+      <dl>
+        <div><dt>Paredes y techos</dt><dd id="rBruta">0 m²</dd></div>
+        <div><dt>Aberturas</dt><dd id="rAberturas">0 m²</dd></div>
+        <div><dt>Superficie a pintar</dt><dd id="rNeta">0 m²</dd></div>
+      </dl>
+      <p class="litros"><span id="rLitros">0</span> litros</p>
+      <p id="rLatas">Cargá las medidas para ver el resultado.</p>
+      <p id="rFijador"></p>
+      <p id="rPrecio"></p>
+      <button type="button" class="btn btn-wa" id="enviarCalc">Enviar medidas por WhatsApp</button>
+      <button type="button" class="btn-chico" id="limpiar">Borrar todo</button>
+    </aside>
+  </div>
+
+  <h3 class="sub">Tabla rápida de referencia</h3>
+  <p class="ayuda">Solo paredes, alto 2,60 m, 1 puerta y 1 ventana, 2 manos de látex interior y 10% de sobrante.</p>
+  <div class="scroll"><table id="tablaRef"><thead><tr><th>Ambiente</th><th>m² a pintar</th><th>Litros</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="urgencias" class="seccion amarilla">
+  <h2>¿Problema de plomería?</h2>
+  <p class="ayuda">Tocá lo que te pasa y mirá qué hacer mientras llega la ayuda.</p>
+  <div class="filtros" id="problemas"></div>
+  <div class="consejo" id="consejo" hidden><p></p><a class="btn btn-wa" id="consejoWa" href="#contacto">Avisar por WhatsApp</a></div>
+  <p class="gas"><b>¿Olor a gas?</b> No enciendas nada, cerrá la llave, ventilá, salí y llamá a la distribuidora de gas o a emergencias.</p>
+</section>
+
+<section class="seccion" id="opinionesSec" hidden>
+  <h2>Opiniones de clientes</h2>
+  <div class="grilla" id="opiniones"></div>
+</section>
+
+<section class="seccion" id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Cómo pido un presupuesto?</summary><p>Completá el formulario de consultas o escribinos por WhatsApp. Sumá fotos y medidas si las tenés.</p></details>
+  <details><summary>¿Los materiales están incluidos?</summary><p>Se define en cada presupuesto: podemos cotizar solo mano de obra o mano de obra con materiales.</p></details>
+  <details><summary>¿La calculadora es exacta?</summary><p>Es una guía. El consumo cambia según el estado de la pared, el color anterior y la marca de la pintura.</p></details>
+  <details><summary>¿Cómo mando fotos?</summary><p>Cuando se abra WhatsApp, enviá tu mensaje y después adjuntá las fotos en el mismo chat.</p></details>
+</section>
+
+<section id="contacto" class="seccion oscura">
+  <h2>Consultas y presupuestos</h2>
+  <div class="calc">
+    <form id="form" novalidate>
+      <label>Nombre *<input name="nombre" autocomplete="name" required></label>
+      <label>Teléfono *<input name="telefono" type="tel" autocomplete="tel" required></label>
+      <label>Barrio o localidad *<input name="zona" required></label>
+      <label>Servicio<select name="servicio"><option>Pintura</option><option>Plomería</option><option>Remodelación</option><option>Mantenimiento general</option><option>Varios</option></select></label>
+      <label>¿Para cuándo?<select name="plazo"><option>Urgente</option><option>Esta semana</option><option selected>Este mes</option><option>Solo quiero cotizar</option></select></label>
+      <label>Contanos qué necesitás *<textarea name="mensaje" rows="4" required></textarea></label>
+      <p class="error" id="error" role="alert"></p>
+      <button class="btn btn-wa" type="submit">Enviar por WhatsApp</button>
+      <button class="btn btn-linea" type="button" id="porMail" hidden>Enviar por correo</button>
+      <small>Tus datos no se guardan en esta página: solo se usan para armar el mensaje que vos enviás.</small>
+    </form>
+    <div class="datos">
+      <h3 id="dDueno"></h3>
+      <p><b>Teléfono</b><span id="dTel"></span></p>
+      <p><b>Correo</b><span id="dMail"></span></p>
+      <p><b>Zona de trabajo</b><span id="dZona"></span></p>
+      <p><b>Horario</b><span id="dHora"></span></p>
+      <p class="redes" id="redes"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>CV Pintura y Plomería</b> · Mantenimiento en general</p>
+  <p>Una solución para cada situación. © <span id="anio"></span></p>
+</footer>
+
+<a class="flotante" data-wa="Hola Cesar, quiero hacer una consulta." href="#contacto" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.500 6.500 6.500l1-1.8-2.300-1.100-.9 1c-1.3-.5-2.300-1.500-2.800-2.800l1-.9L10.400 7.100z" fill="#fff" stroke="none"/></svg>
+</a>
+<div class="aviso" id="aviso" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/trabajos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

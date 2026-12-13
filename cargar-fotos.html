@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Cargar fotos antes y después</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<main class="seccion">
+  <h2>Cargar trabajos</h2>
+  <p class="ayuda">1) Sumá cada trabajo con su foto de antes y de después (sacadas desde el mismo lugar). 2) Descargá <b>trabajos.js</b>. 3) Reemplazá el archivo <b>js/trabajos.js</b> del sitio. Nada se publica hasta que hagas el paso 3.</p>
+  <form id="nuevo">
+    <label>Título<input id="titulo" required></label>
+    <label>Categoría<select id="categoria"><option>Pintura</option><option>Plomería</option><option>Remodelación</option><option>Mantenimiento</option></select></label>
+    <label>Descripción corta<input id="descripcion"></label>
+    <label>Foto ANTES<input type="file" id="fAntes" accept="image/*" required></label>
+    <label>Foto DESPUÉS<input type="file" id="fDespues" accept="image/*" required></label>
+    <button class="btn btn-negro">Agregar trabajo</button>
+    <p id="estado" role="status"></p>
+  </form>
+  <h3 class="sub">Trabajos en la galería</h3>
+  <div id="lista"></div>
+  <button class="btn btn-wa" id="descargar" type="button">Descargar trabajos.js</button>
+  <p class="sub"><a href="index.html">← Volver al sitio</a></p>
+</main>
+<script src="js/trabajos.js"></script>
+<script src="js/cargar.js"></script>
+</body>
+</html>
